@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacroTrack — Калькулятор КБЖВ</title>
+</head>
+<body>
+<header>
+    <p><strong>MacroTrack</strong></p>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="calculator.html" aria-current="page">Калькулятор КБЖВ</a></li>
+            <li><a href="catalog.html">Довідник страв</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Калькулятор добової норми КБЖВ</h1>
+    <p>Вкажіть свої параметри, рівень фізичної активності та мету, щоб розрахувати індивідуальну норму калорій і макронутрієнтів.</p>
+
+    <section>
+        <h2>Параметри користувача</h2>
+        <form>
+            <fieldset>
+                <legend>Стать:</legend>
+                <div>
+                    <input type="radio" id="gender-male" name="gender" value="male" checked>
+                    <label for="gender-male">Чоловіча</label>
+                </div>
+                <div>
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label for="gender-female">Жіноча</label>
+                </div>
+            </fieldset>
+
+            <div>
+                <label for="user-age">Вік (років):</label>
+                <input type="number" id="user-age" name="age" min="10" max="120" required>
+            </div>
+
+            <div>
+                <label for="user-weight">Вага (кг):</label>
+                <input type="number" id="user-weight" name="weight" min="30" max="300" step="0.1" required>
+            </div>
+
+            <div>
+                <label for="user-height">Зріст (см):</label>
+                <input type="number" id="user-height" name="height" min="100" max="250" required>
+            </div>
+
+            <div>
+                <label for="user-activity">Рівень активності:</label>
+                <select id="user-activity" name="activity">
+                    <option value="1.2">Мінімальний (сидячий спосіб життя)</option>
+                    <option value="1.375">Низький (1–3 тренування на тиждень)</option>
+                    <option value="1.55" selected>Помірний (3–5 тренувань на тиждень)</option>
+                    <option value="1.725">Високий (6–7 тренувань на тиждень)</option>
+                    <option value="1.9">Дуже високий (фізична робота + тренування)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="user-goal">Ваша мета:</label>
+                <select id="user-goal" name="goal">
+                    <option value="loss">Схуднення (дефіцит калорій)</option>
+                    <option value="maintain" selected>Підтримка ваги</option>
+                    <option value="gain">Набір м'язової маси (профіцит)</option>
+                </select>
+            </div>
+
+            <button type="submit">Розрахувати норму</button>
+            <button type="reset">Очистити форму</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Розрахована добова норма</h2>
+        <p>Після розрахунку тут з'являться ваші цільові показники:</p>
+        <ul>
+            <li>Калорії: 0 ккал</li>
+            <li>Білки: 0 г</li>
+            <li>Жири: 0 г</li>
+            <li>Вуглеводи: 0 г</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Як відбувається розрахунок</h2>
+        <ol>
+            <li>Визначається базовий обмін речовин (BMR) за формулою Міффліна — Сан Жеора на основі віку, ваги, зросту та статі.</li>
+            <li>Отримане значення множиться на коефіцієнт фізичної активності для визначення загальних витрат енергії (TDEE).</li>
+            <li>Залежно від обраної мети додається профіцит або віднімається дефіцит калорій, після чого норма розподіляється на білки, жири та вуглеводи.</li>
+        </ol>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 MacroTrack. Навчальний веб-проєкт.</p>
+</footer>
+</body>
+</html>

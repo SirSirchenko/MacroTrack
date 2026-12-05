@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacroTrack — Головна</title>
+</head>
+<body>
+<header>
+    <p><strong>MacroTrack</strong></p>
+    <nav>
+        <ul>
+            <li><a href="index.html" aria-current="page">Головна</a></li>
+            <li><a href="calculator.html">Калькулятор КБЖВ</a></li>
+            <li><a href="catalog.html">Довідник страв</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Щоденник харчування</h1>
+    <p>Відстежуйте спожиті калорії та макронутрієнти протягом дня.</p>
+
+    <section>
+        <h2>Денний прогрес КБЖВ</h2>
+        <ul>
+            <li>Калорії: 0 / 2200 ккал</li>
+            <li>Білки: 0 / 160 г</li>
+            <li>Жири: 0 / 70 г</li>
+            <li>Вуглеводи: 0 / 230 г</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Додати прийом їжі</h2>
+        <form>
+            <div>
+                <label for="meal-name">Назва страви:</label>
+                <input type="text" id="meal-name" name="meal-name" placeholder="Наприклад, яєшня" required>
+            </div>
+
+            <div>
+                <label for="meal-calories">Калорії (ккал):</label>
+                <input type="number" id="meal-calories" name="meal-calories" min="0" required>
+            </div>
+
+            <div>
+                <label for="meal-protein">Білки (г):</label>
+                <input type="number" id="meal-protein" name="meal-protein" min="0" step="0.1" required>
+            </div>
+
+            <div>
+                <label for="meal-fats">Жири (г):</label>
+                <input type="number" id="meal-fats" name="meal-fats" min="0" step="0.1" required>
+            </div>
+
+            <div>
+                <label for="meal-carbs">Вуглеводи (г):</label>
+                <input type="number" id="meal-carbs" name="meal-carbs" min="0" step="0.1" required>
+            </div>
+
+            <button type="submit">Додати страву</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Спожиті страви за сьогодні</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>Страва</th>
+                <th>Калорії (ккал)</th>
+                <th>Білки (г)</th>
+                <th>Жири (г)</th>
+                <th>Вуглеводи (г)</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Яєшня</td>
+                <td>200</td>
+                <td>12</td>
+                <td>20</td>
+                <td>1</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 MacroTrack. Навчальний веб-проєкт.</p>
+</footer>
+</body>
+</html>
